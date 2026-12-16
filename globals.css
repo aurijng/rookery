@@ -1,0 +1,7 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+:root { --ink:21 32 43; --paper:238 241 244; --panel:255 255 255; --line:214 220 227; --accent:76 91 212; }
+:root[data-theme="dark"] { --ink:232 237 243; --paper:16 22 29; --panel:24 32 41; --line:44 55 67; --accent:140 154 255; }
+body { @apply bg-paper text-ink font-sans antialiased; }
+input { @apply w-full rounded-md border border-line bg-panel px-3 py-2 outline-none focus:border-accent focus:ring-2 focus:ring-accent/25; }
+.btn { @apply inline-flex items-center justify-center rounded-md bg-accent px-4 py-2 font-medium text-white transition hover:opacity-90 disabled:opacity-50; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
